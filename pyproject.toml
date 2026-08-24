@@ -1,0 +1,21 @@
+[project]
+name = "jellycast-graph"
+version = "0.1.0"
+description = "CLI tool that turns your Jellyfin library's cast metadata into a self-contained HTML actor-connection graph."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+jellycast-graph = "jellycast_graph:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["jellycast_graph"]
+
+[dependency-groups]
+dev = ["pytest>=7.0"]
